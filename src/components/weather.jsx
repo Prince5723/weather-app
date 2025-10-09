@@ -111,7 +111,7 @@ const apiKey = import.meta.env.VITE_WEATHER_API_KEY;
           <h1 className="text-4xl font-bold text-white mb-2 drop-shadow-lg">
             Weather App
           </h1>
-          <p className="text-white/80 drop-shadow">Beautiful weather, beautifully presented</p>
+          <p className="text-white/80 drop-shadow">Get weather information on your fingertips</p>
         </div>
 
         {/* Search Bar */}
